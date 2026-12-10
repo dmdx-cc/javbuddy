@@ -2,7 +2,7 @@
 
 > 一站式影片增强扩展：批量管理、智能磁力筛选、全站划词速查、媒体库入库同步、在线播放、免 VIP 榜单——即装即用。
 
-![JAV全能助手](screenshots/ai-hero-banner.png)
+![JAV全能助手](screenshots/banner.png)
 
 ---
 
@@ -20,6 +20,8 @@
 
 点击即可下载，不用再进 Releases 页找。两种安装方式任选其一：
 
+![三步安装图解](screenshots/install.png)
+
 | 安装方式 | 适用系统 | 直接下载 |
 |---|---|---|
 | **文件格式** · CRX 安装包（zip 内含 crx + 注册表 + 使用说明，解压后拖入浏览器） | Windows | [下载 CRX 版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.2/JavdbBuddy-v3.0.2-CRX-Windows.zip) |
@@ -32,29 +34,31 @@
 
 ## ✨ 核心功能
 
+![九大功能总览](screenshots/features.png)
+
 ### 🏠 列表页 — 入库状态 + 快捷操作
 
 每张卡片实时显示 **Emby / Jellyfin 入库徽标**，一眼分辨哪些已在库；封面下方一排快捷按钮，复制磁力、查看预览、快捷搜索一步到位。
 
-![列表页功能示意](screenshots/ai-feature-list.png)
+![列表页](screenshots/list.png)
 
-### 🧲 智能磁力筛选
+### 🧲 磁力聚合
 
-自动对比多个磁力源，按体积、日期、中字 / 破解等条件挑出最合适的资源，一键下载；支持批量勾选作品，全选、跨页记忆、批量预览下载。
+多个磁力源聚合展示，按体积 / 日期 / 中字破解筛选，一键下载；支持批量勾选、全选、跨页记忆。
 
-![智能磁力筛选](screenshots/ai-feature-magnet.png)
+![磁力聚合](screenshots/magnets.png)
 
-### 🔍 全站划词番号速查
+### 🎞️ 预览图
 
-在**任意网站**选中文字（番号或名字），即弹出工具条：百度 / 谷歌搜索、翻译、复制；番号还能一键进本站搜索。收藏的演员名字全站通用，左右键同时按打开收藏夹。
+悬停卡片即可查看高清预览长图，无需逐张点开。
 
-![全站划词速查](screenshots/ai-feature-selection.png)
+![预览图](screenshots/preview.png)
 
-### ✅ 批量操作
+### 📄 详情页
 
-列表页勾选多个作品，支持全选、跨页记忆选择，批量查看预览、筛选磁力、下载。
+详情页同样带入库状态、快捷工具栏与播放入口。
 
-![批量操作](screenshots/ai-feature-batch.png)
+![详情页](screenshots/detail.png)
 
 ## 📋 全部特性
 
