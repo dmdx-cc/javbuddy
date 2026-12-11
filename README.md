@@ -65,8 +65,8 @@
   </tr>
   <tr>
     <td><a href="https://t.me/xsgz6" target="_blank"><img src="assets/telegram.svg" width="20" height="20" alt="Telegram"> Telegram 私聊</a></td>
-    <td><a href="https://t.me/javdbbuddy" target="_blank"><img src="assets/telegram.svg" width="20" height="20" alt="Telegram"> Telegram 频道</a></td>
-    <td><a href="https://t.me/avdbbuddy_qz" target="_blank"><img src="assets/telegram.svg" width="20" height="20" alt="Telegram"> Telegram 群组</a></td>
+    <td><a href="https://t.me/javBuddy" target="_blank"><img src="assets/telegram.svg" width="20" height="20" alt="Telegram"> Telegram 频道</a></td>
+    <td><a href="https://t.me/javBuddy_qz" target="_blank"><img src="assets/telegram.svg" width="20" height="20" alt="Telegram"> Telegram 群组</a></td>
   </tr>
 </table>
 
