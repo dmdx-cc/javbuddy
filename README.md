@@ -16,7 +16,7 @@
 
 ---
 
-## 📥 最新版下载（v3.0.2）
+## 📥 最新版下载（v3.0.3）
 
 点击即可下载，不用再进 Releases 页找。两种安装方式任选其一：
 
@@ -24,9 +24,9 @@
 
 | 安装方式 | 适用系统 | 直接下载 |
 |---|---|---|
-| **文件格式** · CRX 安装包（zip 内含 crx + 注册表 + 使用说明，解压后拖入浏览器） | Windows | [下载 CRX 版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.2/JavdbBuddy-v3.0.2-CRX-Windows.zip) |
-| **文件夹方式** · 加载文件夹版（解压后在浏览器扩展页开开发者模式加载） | Windows | [下载文件夹版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.2/JavdbBuddy-v3.0.2-Windows.zip) |
-| **文件夹方式** · 加载文件夹版 | Mac | [下载 Mac 版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.2/JavdbBuddy-v3.0.2-Mac.zip) |
+| **文件格式** · CRX 安装包（zip 内含 crx + 注册表 + 使用说明，解压后拖入浏览器） | Windows | [下载 CRX 版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.3/JavdbBuddy-v3.0.3-CRX-Windows.zip) |
+| **文件夹方式** · 加载文件夹版（解压后在浏览器扩展页开开发者模式加载） | Windows | [下载文件夹版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.3/JavdbBuddy-v3.0.3-Windows.zip) |
+| **文件夹方式** · 加载文件夹版 | Mac | [下载 Mac 版](https://github.com/dmdx-cc/javbuddy/releases/download/v3.0.3/JavdbBuddy-v3.0.3-Mac.zip) |
 
 完整安装教程与历史版本见 <a href="https://github.com/dmdx-cc/javbuddy/releases" target="_blank">Releases</a>；更多介绍见 <a href="https://www.dmdx.cc/javbuddy" target="_blank">官网（代码独行）</a>。
 
